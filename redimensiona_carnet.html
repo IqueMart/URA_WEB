@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/icono_unac.png" type="image/png">
+<title>Unidad de Registros Académicos — UNAC</title>
+<meta name="description" content="Unidad de Registros Académicos de la Universidad Nacional del Callao: matrícula, trámites, calificaciones, certificados y graduación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style_validacion.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body class="photo-tool-page">
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand brand-link" href="index.html" aria-label="Volver al inicio">
+      <img class="brand-mark brand-mark-image" src="img/iconounac_2026.png" alt="" aria-hidden="true">
+      <div class="brand-text">
+        <span class="brand-university">Universidad Nacional del Callao</span>
+        <span class="brand-unit">Unidad de Registros Académicos</span>
+      </div>
+    </a>
+  </div>
+</header>
+    <div class="container photo-tool-main">
+    <h2>Ten en cuenta lo siguiente:</h2>
+    <p><strong>Características de tu foto:</strong> Imagen a color con fondo blanco. Tomada de frente sin gorra, gafas oscuras o lentes. La imagen debe enfocarse en el rostro del estudiante a partir de los hombros con ropa formal.
+    La imagen debe estar libre de sellos o enmendaduras. Solo se aceptan imágenes digitales no escaneadas. </p>
+    <p><strong>Formato:</strong> .jpg</p>
+    <h3>Parámetros que debe contener tu imagen:</h3>
+    <table>
+      <tr>
+        <th>N°</th>
+        <th>Nombre</th>
+        <th>Parámetro</th>
+        <th>Desde</th>
+        <th>Hasta</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Tamaño</td>
+        <td>50kb</td>
+        <td>4</td>
+        <td>50</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Dimensión alto</td>
+        <td>Pixeles</td>
+        <td>288</td>
+        <td>288</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Dimensión ancho</td>
+        <td>Pixeles</td>
+        <td>240</td>
+        <td>240</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Resolución</td>
+        <td>dpi</td>
+        <td>300</td>
+        <td>300</td>
+      </tr>
+    </table>
+    <h3>Ver si mi foto tiene los parámetros correctos</h3>
+    <p>Esta función solo valida las dimensiones de la imagen y que cuente con el formato de imagen .jpg, <strong>NO valida</strong> si cuentas con lentes o fondo blanco. <br> Así que asegurate de tener tu foto sin lentes y con fondo blanco.</p>
+    <div class="upload-section">
+      <input type="file" id="fileInput" accept="image/*"><br><br>
+      <img id="preview" class="preview"><br><br>
+      <button id="analyzeBtn" class="btn-primary">Verificar foto</button>
+      <div id="info"></div>
+    </div>
+      <div class="photo-transform-section">
+      <h3>Convierte tu foto de acuerdo a las dimensiones requeridas por SUNEDU</h3>
+      <label for="dni">Primero identifica el tipo de documento que estás usando:<br> 1 = DNI <br> 2 = Pasaporte <br> 3 = Carné de Extranjería <br> 4 = Cédula de Identidad</label>
+      <label for="dni">La foto será renombrada con el formato: <br> [Tipo de Documento] _ [Tu número de Documento de Identidad].jpg <br> <br> Selecciona e ingresa tu número de documento de identidad.</label>
+      <label for="documentType">Tipo de documento:</label>
+      <select id="documentType">
+        <option value="1">DNI (8 dígitos)</option>
+        <option value="2">Pasaporte (9 caracteres)</option>
+        <option value="3">Carné de Extranjería (9 dígitos)</option>
+        <option value="4">Cédula de Identidad (8 dígitos)</option>
+      </select>
+      <label for="dni">Número de tu Documento de Identidad:</label>
+      <input type="text" id="dni" inputmode="numeric" maxlength="8" placeholder="" autocomplete="off"><br>
+      <button id="restructBtn" class="btn-secondary">Transformar foto</button>
+    </div>
+  </div>
+</body>
+
+<footer class="site-footer" id="footer">
+  <div class="container footer-grid">
+
+    <div class="footer-col footer-brand">
+      <div class="footer-logo" aria-hidden="true">       
+        <!-- <span class="footer-logo-num">60</span> -->
+        <img class="footer-logo-num" src="img/aniv_unacwhite.png" alt="" aria-hidden="true">
+                
+      </div>      
+     
+    </div>
+
+    <div class="footer-col">
+      <h4>Directorio UNAC</h4>
+      <ul>
+        <li><a href="https://unac.edu.pe/">UNAC</a></li>
+        <li><a href="https://unac.edu.pe/vicerrectorado-academico/">Vicerrectorado Académico</a></li>
+        <li><a href="https://unac.edu.pe/direccion-de-asuntos-academicos/">Dirección de Asuntos Académicos</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contactos</h4>
+      <ul>
+        <li>Correo: <a href="mailto:ura@unac.edu.pe">ura@unac.edu.pe</a></li>
+        <li>Teléfono: <a href="tel:+4293941">(01) 4293941 anexo 1101</a></li>
+        <li>Av. Juan Pablo II 306, Bellavista, Callao</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Enlaces de interés</h4>
+      <ul>
+        <li><a href="https://unac.edu.pe/transparencia/">Transparencia</a></li>
+        <li><a href="https://unac.edu.pe/licenciamiento-institucional/">Licenciamiento SUNEDU</a></li>
+        <li><a href="https://maps.app.goo.gl/v2ZLUXM6FGkNRwCf8" target="_blank" rel="noopener noreferrer">Mapa del campus</a></li>
+        <li><a href="https://app.unac.edu.pe/sgd/" class="mesa-partes-link"><span class="mesa-partes-icon" aria-hidden="true">✉</span>Mesa de Partes Virtual</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <p style="text-align: center;">© 2026 Universidad Nacional del Callao — Unidad de Registros Académicos. Todos los derechos reservados.</p>
+  </div>
+</footer>
+  <script src="js/validacion.js"></script>
+</html>

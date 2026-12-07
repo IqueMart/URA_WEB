@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/icono_unac.png" type="image/png">
+<title>Unidad de Registros Académicos — UNAC</title>
+<meta name="description" content="Unidad de Registros Académicos de la Universidad Nacional del Callao: emisión de constancias y certificados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+<!-- Modal del Comunicado -->
+  <div id="announcementModal" class="announcement-overlay" role="dialog" aria-modal="true" aria-label="Comunicado sobre carnés universitarios 2026-B" aria-hidden="true">
+    <div class="announcement-card">
+      <div class="announcement-header">
+        <button class="announcement-close-btn" type="button" onclick="closeAnnouncement()" aria-label="Cerrar comunicado">&times;</button>
+      </div>
+      
+      <div class="announcement-img-container">
+        <img src="img/anuncio_carnet26b.png" alt="Comunicado sobre los carnés universitarios 2026-B">
+      </div>
+
+      <div class="announcement-footer">
+        <a href="#comunicados" class="announcement-action-btn" onclick="closeAnnouncement()">
+          Ver más comunicados &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand brand-link" href="index.html" aria-label="Volver al inicio">
+      <img class="brand-mark brand-mark-image" src="img/iconounac_2026.png" alt="" aria-hidden="true">
+      <div class="brand-text">
+        <span class="brand-university">Universidad Nacional del Callao</span>
+        <span class="brand-unit">Unidad de Registros Académicos</span>
+      </div>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú de navegación">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#comunicados">Comunicados</a>
+      <a href="#nosotros">Acerca de</a>
+      <a href="#atenciones">Atenciones</a>
+      <a href="#jefatura">Jefatura</a>
+      <a href="#footer">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">Dirección de Asuntos Académicos · UNAC</p>
+      <h1>Unidad de Registros<br>Académicos</h1>
+      <p class="hero-lede">Somos la instancia responsable de administrar, custodiar y certificar mediante constancias y certificados de estudios el registro oficial de la vida académica de cada estudiante de la Universidad Nacional del Callao.</p>
+      <div class="hero-actions">
+        <a href="#comunicados" class="btn btn-primary">Últimos comunicados</a>
+        <a href="#atenciones" class="btn btn-ghost">Información y servicios</a>
+      </div>
+    </div>
+    <div class="hero-grid-line" aria-hidden="true"></div>
+  </section>
+
+  <section class="comunicados reveal-section" id="comunicados">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Al día</span>
+        <h2>Comunicados</h2>
+        <p>Avisos oficiales, cronogramas y disposiciones vigentes de la unidad.</p>
+      </div>
+
+      <div class="comunicados-grid">
+        <ul class="comunicado-list">
+
+          <li class="comunicado-item">
+            <a class="comunicado-link is-active" href="#" data-image="img/anuncio_carnet26b.png">
+              <span class="comunicado-icon icon-tramite" aria-hidden="true"></span>
+              <span class="comunicado-body">
+                <span class="comunicado-meta">
+                  <span class="tag tag-tramite">Aviso importante</span>
+                  <time datetime="2026-09-17">17 de septiembre de 2026</time>
+                </span>
+                <span class="comunicado-title">Comunicado sobre los carnés universitarios 2026-B</span>
+                <span class="comunicado-desc">Debido a fallas técnicas en los sistemas de la SUNEDU, aún no se publican las listas de solicitudes aprobadas ni de fotos por corregir. Las fechas se anunciarán cuando se restablezca el servicio.</span>
+              </span>
+            </a>
+          </li>
+          
+        <li class="comunicado-item">
+          <a class="comunicado-link" href="#" data-image="img/Flyer_entregacarnets.png" data-pdf="docs/REPORTE DE CARNES UNIVERSITARIOS 2026-A EMITIDOS.pdf">
+            <span class="comunicado-icon icon-matricula" aria-hidden="true"></span>
+            <span class="comunicado-body">
+              <span class="comunicado-meta">
+                <span class="tag tag-matricula">Entrega de carnés</span>
+                <time datetime="2026-06-15">15 de junio de 2026</time>
+              </span>
+              <span class="comunicado-title">Entrega de carnés 2026-A</span>
+              <span class="comunicado-desc">Consulta la relación de carnés universitarios emitidos y acércate a la dirección de escuela de tu facultad para recoger el tuyo.</span>
+            </span>
+          </a>
+        </li>
+        <li class="comunicado-item">
+          <a class="comunicado-link" href="#" data-image="img/Flyer_carnetsemitidos.png" data-pdf="docs/REPORTE DE CARNES UNIVERSITARIOS 2026-A EMITIDOS.pdf">
+            <span class="comunicado-icon icon-grados" aria-hidden="true"></span>
+            <span class="comunicado-body">
+              <span class="comunicado-meta">
+                <span class="tag tag-grados">Carnés que serán emitidos</span>
+                <time datetime="2026-05-15">15 de mayo de 2026</time>
+              </span>
+              <span class="comunicado-title">Lista de carnés que serán emitidos</span>
+              <span class="comunicado-desc">Lista actualizada de solicitudes de carnés universitarios aceptadas para su emisión en el semestre 2026-A.</span>
+            </span>
+          </a>
+        </li>
+
+        <li class="comunicado-item">
+          <a class="comunicado-link" href="#" data-image="img/Flyer_carnetsobservados.png" data-pdf="docs/REPORTE DE CARNES UNIVERSITARIOS 2026-A NO SE EMITIRAN.pdf">
+            <span class="comunicado-icon icon-calificaciones" aria-hidden="true"></span>
+            <span class="comunicado-body">
+              <span class="comunicado-meta">
+                <span class="tag tag-calificaciones">Carnés que no serán emitidos</span>
+                <time datetime="2026-05-15">15 de mayo de 2026</time>
+              </span>
+              <span class="comunicado-title">Lista de carnés que no serán emitidos</span>
+              <span class="comunicado-desc">Lista actualizada de solicitudes observadas que no serán emitidas para el semestre 2026-A.</span>
+            </span>
+          </a>
+        </li>
+
+      </ul>
+
+      <aside class="comunicado-preview" aria-live="polite">
+        <figure>
+          <img src="img/anuncio_carnet26b.png" alt="Comunicado sobre los carnés universitarios 2026-B" class="preview-image">
+        </figure>
+        <div class="preview-body">
+          <span class="preview-title">Comunicado sobre los carnés universitarios 2026-B</span>
+          <p class="preview-copy">Debido a fallas técnicas en los sistemas de la SUNEDU, aún no se publican las listas de solicitudes aprobadas ni de fotos por corregir. Las fechas se anunciarán cuando se restablezca el servicio.</p>
+          <button class="btn btn-ghost section-kicker preview-btn" type="button" aria-label="Abrir vista previa en PDF" disabled hidden>Ver más</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+  </section>
+
+  <section class="nosotros reveal-section" id="nosotros">
+    <div class="container nosotros-grid">
+      <div class="nosotros-copy">
+        <span class="section-kicker">Quiénes somos</span>
+        <h2>Acerca de nosotros</h2>
+        <p class="nosotros-intro">La Unidad de Registros Académicos custodia el historial académico oficial de más de veinte mil estudiantes y egresados, garantizando la integridad, trazabilidad y validez legal de cada registro emitido por la universidad.</p>
+
+        <div class="nosotros-cols">
+          <div class="nosotros-block">
+            <h3>Misión</h3>
+            <p>Administrar con exactitud y transparencia el registro académico institucional, brindando información oportuna y documentos fidedignos a estudiantes, egresados y entidades externas.</p>
+          </div>
+          <div class="nosotros-block">
+            <h3>Visión</h3>
+            <p>Ser la unidad de referencia en gestión documentaria académica del país, mediante procesos digitalizados, seguros y accesibles para toda la comunidad universitaria.</p>
+          </div>
+          <div class="nosotros-block">
+            <h3>Valores</h3>
+            <ul class="valores-list">
+              <li>Integridad en el manejo de la información</li>
+              <li>Precisión documentaria</li>
+              <li>Confidencialidad de datos personales</li>
+              <li>Servicio orientado al usuario</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="nosotros-visual" aria-hidden="true">
+        <img src="img/logros_ura.png" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </section>
+
+  <section class="atenciones reveal-section" id="atenciones">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Servicios</span>
+        <h2>Atenciones</h2>
+        <p>Principales informaciones que gestionamos.</p>
+      </div>
+
+      <div class="atenciones-grid">
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48"><path d="M10 6h20l8 8v28H10Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 6v8h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 26h16M16 32h10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M12 18l6-3 6 3-6 3Z" fill="currentColor"/><path d="M15 19.5v3c0 .5.7 1 1.5 1s1.5-.5 1.5-1v-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            
+          </div>
+          <h3>Manual de trámites en el SGA</h3>
+          <p class="atencion-summary">Consulta los pasos para realizar tus trámites a través del SGA.</p>
+          <a class="atencion-link" href="docs/MANUAL TRAMITE SGA.pdf">Ver información →</a>
+        </article>
+
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="32" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 18h16M16 24h16M16 30h10" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Pago de Servicios Académicos</h3>
+          <p class="atencion-summary">Aprobado por Resolución de Consejo Universitario Nº 070-2025-R, mira las nuevas tarifas aquí.</p>
+          <a class="atencion-link" href="docs/070-25-R APRUEBA TUPA UNAC 2025.pdf">Ver información →</a>
+        </article>
+
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 14a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4zm24-8v8M16 3v8m-8 8h32m-18 8h2m0 0v6" /></svg>
+          </div>
+          <h3>Calendario académico de pregrado</h3>
+          <p class="atencion-summary">Consulta el calendario de actividades académicas de pregrado para 2026.</p>
+          <a class="atencion-link" href="docs/CALENDARIO ACADEMICO ANUAL 2026 - PREGRADO.pdf">Ver información →</a>
+        </article>
+
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+           <svg viewBox="0 0 48 48" width="48" height="48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 14a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4zm24-8v8M16 3v8m-8 8h32m-18 8h2m0 0v6" /></svg>
+          </div>
+          <h3>Calendario académico de posgrado</h3>
+          <p class="atencion-summary">Consulta el calendario de actividades académicas de posgrado para 2026.</p>
+          <a class="atencion-link" href="docs/CALENDARIO ACADEMICO ANUAL 2026 - POSGRADO.pdf">Ver información →</a>
+        </article>
+
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="48" height="48"><path fill="none" d="M0 0h48v48H0z" /><path fill="currentColor" d="M35.46 24.924q.428 0 .716-.288t.286-.712t-.288-.714t-.712-.286h-6.154q-.426 0-.714.286q-.286.286-.286.714t.286.712t.714.288zm0-5.54q.428 0 .716-.286t.286-.714t-.288-.712t-.712-.288h-6.154q-.426 0-.714.288q-.286.288-.286.712t.286.714t.714.286zM18.154 26.61q-1.646 0-2.788.228q-1.144.228-2.05.736q-.78.42-1.178.918t-.396 1.064q0 .446.354.75t.888.304h10.34q.534 0 .888-.33t.354-.786q0-.504-.378-.978t-1.196-.94q-.908-.51-2.05-.738t-2.788-.228m2.132-4.1q.868-.866.868-2.132t-.868-2.132t-2.132-.868t-2.132.868t-.868 2.132t.868 2.134t2.132.866t2.132-.866M9.23 38q-1.38 0-2.306-.924T6 34.768V13.232q0-1.382.926-2.306T9.23 10h29.54q1.38 0 2.304.926T42 13.232v21.536q0 1.38-.926 2.304T38.77 38zm0-2h29.54q.46 0 .846-.384t.384-.848V13.232q0-.462-.384-.848T38.77 12H9.23q-.46 0-.846.384t-.384.848v21.536q0 .46.384.848t.848.384M6 36V12z" /></svg>
+          </div>
+          <h3>Carnés Universitarios</h3>
+          <p class="atencion-summary">Consulta los pasos para solicitar tu carné universitario este semestre académico.</p>
+          <a class="atencion-link" href="docs/MANUAL CARNET 2026.pdf">Ver información →</a>
+        </article>
+
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 16v8l6 4" stroke="currentColor" stroke-width="2.5" fill="none"/></svg>
+          </div>
+          <h3>Reservas Académicas</h3>
+          <p class="atencion-summary">Mira cómo realizar una reserva académica en este año 2026.</p>
+          <a class="atencion-link" href="docs/MANUAL RESERVA 2026.pdf">Ver información →</a>
+        </article>
+
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 16v8l6 4" stroke="currentColor" stroke-width="2.5" fill="none"/></svg>
+          </div>
+          <h3>Reingreso</h3>
+          <p class="atencion-summary">Mira cómo realizar el proceso de reingreso en este año 2026.</p>
+          <a class="atencion-link" href="docs/MANUAL REINGRESO 2026.pdf">Ver información →</a>
+        </article>
+
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48"><path d="M34 6H12a2 2 0 0 0-2 2v32a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2V10l-4-4z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M34 6v4h4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 14h12M16 20h8M16 32h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M26 23.5l5.5-5.5M31.5 29l5.5-5.5M26 23.5l5.5 5.5M31.5 18l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M28.75 26.25l-7.5 7.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Resoluciones Académicas</h3>
+          <p class="atencion-summary">Revisa las resoluciones académicas sobre renuncias, reingresos, corrección de datos y calendarios académicos anteriores.</p>
+          <a class="atencion-link" href="res_ura.html">Ver información →</a>
+        </article>
+        
+        <article class="atencion-card">
+          <div class="atencion-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="48" height="48"><path fill="none" d="M0 0h48v48H0z" /><path fill="currentColor" d="M35.46 24.924q.428 0 .716-.288t.286-.712t-.288-.714t-.712-.286h-6.154q-.426 0-.714.286q-.286.286-.286.714t.286.712t.714.288zm0-5.54q.428 0 .716-.286t.286-.714t-.288-.712t-.712-.288h-6.154q-.426 0-.714.288q-.286.288-.286.712t.286.714t.714.286zM18.154 26.61q-1.646 0-2.788.228q-1.144.228-2.05.736q-.78.42-1.178.918t-.396 1.064q0 .446.354.75t.888.304h10.34q.534 0 .888-.33t.354-.786q0-.504-.378-.978t-1.196-.94q-.908-.51-2.05-.738t-2.788-.228m2.132-4.1q.868-.866.868-2.132t-.868-2.132t-2.132-.868t-2.132.868t-.868 2.132t.868 2.134t2.132.866t2.132-.866M9.23 38q-1.38 0-2.306-.924T6 34.768V13.232q0-1.382.926-2.306T9.23 10h29.54q1.38 0 2.304.926T42 13.232v21.536q0 1.38-.926 2.304T38.77 38zm0-2h29.54q.46 0 .846-.384t.384-.848V13.232q0-.462-.384-.848T38.77 12H9.23q-.46 0-.846.384t-.384.848v21.536q0 .46.384.848t.848.384M6 36V12z" /></svg>
+          </div>
+          <h3>Redimensionar foto para carné</h3>
+          <p class="atencion-summary">Revisa y corrige tu foto al formato requerido por la SUNEDU para el proceso del carné universitario.</p>
+          <a class="atencion-link" href="redimensiona_carnet.html">Ver información →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+<section class="jefatura reveal-section" id="jefatura">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="section-kicker">Organigrama</span>
+      <h2>Estructura Organizacional</h2>
+      <p>Equipo de trabajo de la Unidad de Registros Académicos.</p>
+    </div>
+
+    <div class="organigrama-tree">
+      
+      <!-- 1. NIVEL SUPERIOR: Jefatura -->
+      <div class="tree-level level-jefatura">
+        <article class="tree-node node-jefatura">
+          <div class="jefatura-photo">
+            <img src="img/jefatura.png" alt="Mg. Liz Giovanna LLactacondor de la Cruz">
+          </div>
+          <div class="jefatura-copy">
+            <span class="nodo-tag">Anexo 1099</span>
+            <h3>Mg. Liz Giovanna LLactacondor de la Cruz</h3>
+            <p class="jefatura-desc">Responsable de dirigir la administración del registro académico institucional y supervisar la emisión de documentos oficiales.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Eje Vertical Principal Único (Traspasa Secretaría y Programador) -->
+      <div class="main-axis-container">
+        <div class="line-v line-main-axis"></div>
+
+        <!-- Rama 1: Secretaría -->
+        <div class="branch-item">
+          <div class="line-h line-branch"></div>
+          <article class="tree-node node-sub">
+            <span class="nodo-tag">Anexo 1101</span>
+            <h4>Secretaría de la Jefatura</h4>
+            <p>Atención de correspondencia y trámite documentario institucional.</p>
+            
+          </article>
+        </div>
+        <!-- Rama 2: Programador -->
+        <div class="branch-item">
+          <div class="line-h line-branch"></div>
+          <article class="tree-node node-sub">
+            <span class="nodo-tag">Anexo 1100</span>
+            <h4>Programador de Sistemas</h4>
+            <p>Desarrollo, mantenimiento y soporte informático.</p>
+           
+          </article>
+        </div>
+      </div>
+
+      <!-- 3. NIVEL INFERIOR: 6 Operadores (3 Cols x 2 Filas) con Conectores Perfectos -->
+      <div class="tree-level level-operadores">
+        
+        <!-- Columna 1 -->
+        <div class="col-operador">
+          <article class="tree-node node-operador">
+            <span class="nodo-tag">Anexo 1102</span>
+            <h4>Operador encargado de la FCC y FIIS</h4>
+            <p>Responsable de emitir constancias y certificados y brindar apoyo a estudiantes de las facultades a cargo.</p>
+          </article>
+          <div class="line-v line-col-mid"></div>
+          <article class="tree-node node-operador">
+            <span class="nodo-tag">Anexo 1103</span>
+            <h4>Operador encargado de la FIQ, FIME y FIARN</h4>
+            <p>Responsable de emitir constancias y certificados y brindar apoyo a estudiantes de las facultades a cargo.</p>
+          </article>
+        </div>
+
+        <!-- Columna 2 -->
+        <div class="col-operador col-center">
+          <article class="tree-node node-operador">
+            <span class="nodo-tag">Anexo 1103</span>
+            <h4>Operador encargado de la FCE y FIEE</h4>
+            <p>Responsable de emitir constancias y certificados y brindar apoyo a estudiantes de las facultades a cargo.</p>
+          </article>
+          <div class="line-v line-col-mid"></div>
+          <article class="tree-node node-operador">
+            <span class="nodo-tag">Anexo 1103</span>
+            <h4>Operador encargado de la FCA,FIPA y FCNM</h4>
+            <p>Responsable de emitir constancias y certificados y brindar apoyo a estudiantes de las facultades a cargo.</p>
+          </article>
+        </div>
+
+        <!-- Columna 3 -->
+        <div class="col-operador">
+          <article class="tree-node node-operador">
+            <span class="nodo-tag">Anexo 1116 </span>
+            <h4>Operador encargado de la FCS y FCED</h4>
+            <p>Responsable de emitir constancias y certificados y brindar apoyo a estudiantes de las facultades a cargo.</p>
+          </article>
+          <div class="line-v line-col-mid"></div>
+          <article class="tree-node node-operador">
+            <span class="nodo-tag">Anexo 1116</span>
+            <h4>Operador encargado de las Unidades de Posgrado</h4>
+            <p>Responsable de emitir constancias y certificados y brindar apoyo a estudiantes de las Unidades de Posgrado a cargo.</p>
+          </article>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container footer-grid">
+
+    <div class="footer-col footer-brand">
+      <div class="footer-logo" aria-hidden="true">       
+        <!-- <span class="footer-logo-num">60</span> -->
+        <img title="Hecho por 𝓘𝓙𝓒𝓜" class="footer-logo-num" src="img/aniv_unacwhite.png" alt="" aria-hidden="true">
+                
+      </div>      
+     
+    </div>
+
+    <div class="footer-col">
+      <h4>Directorio UNAC</h4>
+      <ul>
+        <li><a href="https://unac.edu.pe/">UNAC</a></li>
+        <li><a href="https://unac.edu.pe/vicerrectorado-academico/">Vicerrectorado Académico</a></li>
+        <li><a href="https://unac.edu.pe/direccion-de-asuntos-academicos/">Dirección de Asuntos Académicos</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contactos</h4>
+      <ul>
+        <li>Correo: <a href="mailto:ura@unac.edu.pe">ura@unac.edu.pe</a></li>
+        <li>Teléfono: <a href="tel:+4293941">(01) 4293941 anexo 1101</a></li>
+        <li>Av. Juan Pablo II 306, Bellavista, Callao</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Enlaces de interés</h4>
+      <ul>
+        <li><a href="https://unac.edu.pe/transparencia/">Transparencia</a></li>
+        <li><a href="https://unac.edu.pe/licenciamiento-institucional/">Licenciamiento SUNEDU</a></li>
+        <li><a href="https://maps.app.goo.gl/v2ZLUXM6FGkNRwCf8" target="_blank" rel="noopener noreferrer">Mapa del campus</a></li>
+        <li><a href="https://app.unac.edu.pe/sgd/" class="mesa-partes-link"><span class="mesa-partes-icon" aria-hidden="true">✉</span>Mesa de Partes Virtual</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <p style="text-align: center;">© 2026 Universidad Nacional del Callao — Unidad de Registros Académicos. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
